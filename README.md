@@ -1,7 +1,5 @@
 This is the source code for paper "MGARE: Multimodal Graph Attention-Guided Relation Extraction for Visually-Rich Document"
 
-<img src="./figs/framework.JPG" alt="framework"/>
-
 CUDA_VISIBLE_DEVICES=0,1,2,3 python -m torch.distributed.launch --nproc_per_node=4 tasks/run_xfun_re_inf.py \ 
 --model_name_or_path  /your_path/layoutxlm-base \
 --output_dir your_output_dir/output \
