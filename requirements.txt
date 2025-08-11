@@ -1,0 +1,15 @@
+-f https://download.pytorch.org/whl/torch_stable.html
+-f https://dl.fbaipublicfiles.com/detectron2/wheels/cu110/torch1.7/index.html
+
+datasets==2.16
+torch==1.7.1+cu110
+torchvision==0.8.2+cu110
+transformers==4.13
+detectron2==0.3
+seqeval==1.2.2
+wandb
+sentencepiece
+easyocr==1.7.1
+opencv-contrib-python==4.10.0.84
+
+timm
