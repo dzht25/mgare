@@ -1,0 +1,1 @@
+from .mgat_model import MGAT
